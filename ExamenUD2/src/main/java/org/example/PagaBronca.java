@@ -13,8 +13,6 @@ public class PagaBronca {
         int monitor = 5;
         int suegra = 1000;
         int resultado = 0;
-        boolean s = true;
-        boolean n = false;
 
         while (seguir) {
 
@@ -42,34 +40,36 @@ public class PagaBronca {
                     System.out.println("Puntuación de la bronca: " + resultado);
                     System.out.println("Quieres añadir otra bronca? (s-n)");
                     String op = teclado.next();
+                    boolean s = op.contains("s");
+                    boolean n = op.contains("n");
 
-                    if (Boolean.parseBoolean(op = String.valueOf(s))) {
+                    if ( s ) {
                         bronca = bronca + 1;
                         continue;
-                    }
-                    if (Boolean.parseBoolean(op = String.valueOf(n))) {
+                    } else if ( n ) {
 
                         System.out.println("Este es el resultado de esta semana: " + resultado);
-                        if (resultado > 100000 ) {
+                        if (resultado >= 100000 ) {
 
                             System.out.println("ESTA SEMANA SIN PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado <= 100000 && resultado >= 10000) {
+                        } else if (resultado <= 100000 && resultado >= 10000) {
 
                             System.out.println("ESTA SEMANA MEDIA PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado < 10000) {
+                        } else if (resultado < 10000) {
 
                             System.out.println("ESTA SEMANA TE LIBRAS");
+                            seguir = false;
                             break;
 
                         }
+
+                        seguir = false;
 
                     }
 
@@ -78,34 +78,36 @@ public class PagaBronca {
                     System.out.println("Puntuación de la bronca: " + resultado);
                     System.out.println("Quieres añadir otra bronca? (s-n)");
                     op = teclado.next();
+                    s = op.contains("s");
+                    n = op.contains("n");
 
-                    if (Boolean.parseBoolean(op = String.valueOf(s))) {
+                    if ( s ) {
                         bronca = bronca + 1;
                         continue;
-                    }
-                    if (Boolean.parseBoolean(op = String.valueOf(n))) {
+                    } else if ( n ) {
 
                         System.out.println("Este es el resultado de esta semana: " + resultado);
-                        if (resultado > 100000 ) {
+                        if (resultado >= 100000 ) {
 
                             System.out.println("ESTA SEMANA SIN PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado <= 100000 && resultado >= 10000) {
+                        } else if (resultado < 100000 && resultado > 10000) {
 
                             System.out.println("ESTA SEMANA MEDIA PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado < 10000) {
+                        } else if (resultado < 10000) {
 
                             System.out.println("ESTA SEMANA TE LIBRAS");
+                            seguir = false;
                             break;
-
                         }
+
+                        seguir = false;
+
 
                     }
 
@@ -115,34 +117,35 @@ public class PagaBronca {
                     System.out.println("Puntuación de la bronca: " + resultado);
                     System.out.println("Quieres añadir otra bronca? (s-n)");
                     op = teclado.next();
+                    s = op.contains("s");
+                    n = op.contains("n");
 
-                    if (Boolean.parseBoolean(op = String.valueOf(s))) {
+                    if ( s ) {
                         bronca = bronca + 1;
                         continue;
-                    }
-                    if (Boolean.parseBoolean(op = String.valueOf(n))) {
+                    } else if ( n ) {
 
                         System.out.println("Este es el resultado de esta semana: " + resultado);
-                        if (resultado > 100000 ) {
+                        if (resultado >= 100000 ) {
 
                             System.out.println("ESTA SEMANA SIN PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado <= 100000 && resultado >= 10000) {
+                        } else if (resultado < 100000 && resultado > 10000) {
 
                             System.out.println("ESTA SEMANA MEDIA PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado < 10000) {
+                        } else if (resultado < 10000) {
 
                             System.out.println("ESTA SEMANA TE LIBRAS");
+                            seguir = false;
                             break;
-
                         }
+
+                        seguir = false;
 
                     }
 
@@ -151,34 +154,36 @@ public class PagaBronca {
                     System.out.println("Puntuación de la bronca: " + resultado);
                     System.out.println("Quieres añadir otra bronca? (s-n)");
                     op = teclado.next();
+                    s = op.contains("s");
+                    n = op.contains("n");
 
-                    if (Boolean.parseBoolean(op = String.valueOf(s))) {
+                    if ( s ) {
                         bronca = bronca + 1;
                         continue;
-                    }
-                    if (Boolean.parseBoolean(op = String.valueOf(n))) {
+                    } else if ( n ) {
 
                         System.out.println("Este es el resultado de esta semana: " + resultado);
-                        if (resultado > 100000 ) {
+                        if (resultado >= 100000 ) {
 
                             System.out.println("ESTA SEMANA SIN PAGA");
+                            seguir = false;
                             break;
 
-                        }
-
-                        if (resultado <= 100000 && resultado >= 10000) {
+                        } else if (resultado < 100000 && resultado > 10000) {
 
                             System.out.println("ESTA SEMANA MEDIA PAGA");
+                            seguir = false;
                             break;
 
-                        }
 
-                        if (resultado < 10000) {
+                        } else if (resultado < 10000) {
 
                             System.out.println("ESTA SEMANA TE LIBRAS");
+                            seguir = false;
                             break;
-
                         }
+
+                        seguir = false;
 
                     }
 
@@ -187,41 +192,50 @@ public class PagaBronca {
                     System.out.println("Puntuación de la bronca: " + resultado);
                     System.out.println("Quieres añadir otra bronca? (s-n)");
                     op = teclado.next();
+                    s = op.contains("s");
+                    n = op.contains("n");
 
-                    if (Boolean.parseBoolean(op = String.valueOf(s))) {
+                    if ( s ) {
                         bronca = bronca + 1;
                         continue;
-                    }
-                    if (Boolean.parseBoolean(op = String.valueOf(n))) {
+                    } else if ( n ) {
 
                         System.out.println("Este es el resultado de esta semana: " + resultado);
-                        if (resultado > 100000 ) {
+                        if (resultado >= 100000 ) {
 
                             System.out.println("ESTA SEMANA SIN PAGA");
+                            seguir = false;
                             break;
 
-                        }
 
-                        if (resultado <= 100000 && resultado >= 10000) {
+                        } else if (resultado < 100000 && resultado > 10000) {
 
                             System.out.println("ESTA SEMANA MEDIA PAGA");
+                            seguir = false;
                             break;
 
-                        }
 
-                        if (resultado < 10000) {
+                        } else if (resultado < 10000) {
 
                             System.out.println("ESTA SEMANA TE LIBRAS");
+                            seguir = false;
                             break;
 
+
                         }
+
 
                     }
 
                 default:
-                    break;
+                    System.out.println("No es válido");
+                    seguir = false;
             }
 
+        }
+
+        if (seguir = false) {
+            return;
         }
 
     }
